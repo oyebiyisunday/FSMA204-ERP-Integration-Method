@@ -1,0 +1,5 @@
+# Office lock files and OS clutter
+~$*
+.DS_Store
+Thumbs.db
+node_modules/

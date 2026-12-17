@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this guide, please cite it as below."
+type: report
+title: "Mapping ERP Data to FSMA 204 Traceability Events: A Vendor-Neutral Method with Illustrative SAP Field Mappings"
+authors:
+  - family-names: Oyebiyi
+    given-names: Sunday Michael
+    orcid: "https://orcid.org/0009-0000-1747-4710"
+keywords:
+  - FSMA 204
+  - food traceability
+  - key data elements
+  - critical tracking events
+  - ERP
+  - SAP
+version: "1.1"
+date-released: "2026-12-17"
+url: "https://github.com/oyebiyisunday/FSMA204-ERP-Integration-Method"
+repository-code: "https://github.com/oyebiyisunday/FSMA204-ERP-Integration-Method"
+abstract: "A vendor-neutral integration guide that maps each FSMA 204 Key Data Element for receiving, transformation and shipping to a candidate ERP/SAP source field, a normalization rule and check, and an evidence status, with rules for reversals, returns, batch splits, internal transfers and repacking, data-quality checks and a fully synthetic worked example. Not legal advice, FDA guidance or a compliance certification."
+license: CC-BY-4.0
