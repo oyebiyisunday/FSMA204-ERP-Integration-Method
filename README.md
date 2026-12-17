@@ -8,7 +8,7 @@ For the receiving, transformation and shipping events, the guide maps each Key D
 
 ## Contents
 
-- [`FSMA204_ERP_SAP_Field_Mapping_Method/`](FSMA204_ERP_SAP_Field_Mapping_Method/): the integration guide (PDF/A and Word), the mapping as a CSV file, and the script that builds them.
+- [`FSMA204_ERP_SAP_Field_Mapping_Method/`](FSMA204_ERP_SAP_Field_Mapping_Method/): the integration guide (PDF and Word), the mapping as a CSV file, and the script that builds them.
 - [`CHANGELOG.md`](CHANGELOG.md): what changed in each version.
 - [`data/`](data/): archived copies of the FDA sources the guide cites, with their original URLs and dates.
 

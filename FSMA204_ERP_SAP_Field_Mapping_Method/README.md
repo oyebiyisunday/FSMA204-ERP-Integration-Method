@@ -16,7 +16,7 @@ The method does not require any particular product. The SAP tables and fields ar
 
 | File | Role |
 | --- | --- |
-| `FSMA204_ERP_SAP_Field_Mapping_Method_v1.1.pdf` | The integration guide (PDF/A) |
+| `FSMA204_ERP_SAP_Field_Mapping_Method_v1.1.pdf` | The integration guide (PDF, fonts embedded) |
 | `FSMA204_ERP_SAP_Field_Mapping_Method_v1.1.docx` | The same guide as an editable Word file |
 | `FSMA204_KDE_SAP_Mapping.csv` | The mapping in Tables 2 to 4 as a CSV file (UTF-8) |
 | `build_guide.js` | Script that generates the Word file and the CSV |
@@ -33,7 +33,7 @@ npm ci
 node build_guide.js
 ```
 
-Then export the Word file to PDF/A, either in Microsoft Word (File → Save As → PDF, Options → "PDF/A compliant", as used for version 1.1) or with LibreOffice:
+Then export the Word file to PDF, either in Microsoft Word (File → Save As → PDF, as used for version 1.1; tick "PDF/A compliant" under Options for an archival PDF/A file) or with LibreOffice as PDF/A-2:
 
 ```bash
 soffice --headless --convert-to 'pdf:writer_pdf_Export:{"SelectPdfVersion":{"type":"long","value":"2"}}' FSMA204_ERP_SAP_Field_Mapping_Method_v1.1.docx
