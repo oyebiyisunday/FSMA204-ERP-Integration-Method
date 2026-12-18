@@ -1,5 +1,7 @@
 # Mapping ERP Data to FSMA 204 Traceability Events
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25363946.svg)](https://doi.org/10.5281/zenodo.25363946)
+
 A vendor-neutral method for producing FDA Food Traceability Rule records (FSMA Section 204; 21 CFR Part 1, Subpart S) from the ERP/SAP systems a food plant already runs, by Sunday Michael Oyebiyi. Version 1.1.
 
 **Read the guide:** [FSMA204_ERP_SAP_Field_Mapping_Method_v1.1.pdf](FSMA204_ERP_SAP_Field_Mapping_Method/FSMA204_ERP_SAP_Field_Mapping_Method_v1.1.pdf)
@@ -14,7 +16,9 @@ For the receiving, transformation and shipping events, the guide maps each Key D
 
 ## How to cite
 
-See [`CITATION.cff`](CITATION.cff).
+Oyebiyi, S. M. (2026). *Mapping ERP Data to FSMA 204 Traceability Events: A Vendor-Neutral Method with Illustrative SAP Field Mappings* (Version 1.1) [Technical note]. Zenodo. https://doi.org/10.5281/zenodo.25363946
+
+Version 1.1 is archived on Zenodo under DOI [10.5281/zenodo.25363946](https://doi.org/10.5281/zenodo.25363946). To cite all versions, use [10.5281/zenodo.25363945](https://doi.org/10.5281/zenodo.25363945), which always resolves to the latest. See also [`CITATION.cff`](CITATION.cff).
 
 ## Notice
 
